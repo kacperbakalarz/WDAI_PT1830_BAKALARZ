@@ -1,0 +1,30 @@
+body {
+    background-color: lightcoral;
+    font-family: sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    gap: 1rem;
+}
+
+.form {
+    display: flex;
+    gap: 12px;
+}
+
+.textarea {
+    text-align: center;
+}
+
+#com {
+    margin: 0;
+    text-align: center;
+}

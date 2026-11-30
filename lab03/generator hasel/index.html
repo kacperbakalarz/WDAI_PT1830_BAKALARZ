@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hasla</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <form id="passwordForm">
+            <textarea id="mindlug" placeholder="min dlugosc"></textarea>
+            <textarea id="maxdlug" placeholder="max dlugosc"></textarea>
+            <div class="checkbox-row">
+                <input type="checkbox" id="capital">
+                <label for="capital">wielkie Litery</label>
+            </div>
+            <div class="checkbox-row">
+                <input type="checkbox" id="special">
+                <label for="special">znaki Specjalne</label>
+            </div>
+            
+            <button id="generate">Wygeneruj hasło</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

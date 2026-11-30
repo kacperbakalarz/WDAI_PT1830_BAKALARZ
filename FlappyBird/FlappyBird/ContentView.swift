@@ -275,8 +275,8 @@ struct ContentView: View {
                 
                 if pipeX < -pipeWidth {
                     pipeX = geo.size.width + pipeWidth
-                    let minGapY = pipeGapHeight / 2 + 60
-                    let maxGapY = geo.size.height - baseHeight - pipeGapHeight / 2 - 60
+                    let minGapY = pipeGapHeight / 2 + 30
+                    let maxGapY = geo.size.height - baseHeight - pipeGapHeight / 2 - 30
                     if maxGapY > minGapY {
                         pipeGapY = CGFloat.random(in: minGapY...maxGapY)
                     }
